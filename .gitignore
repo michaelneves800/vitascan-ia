@@ -1,0 +1,4 @@
+ai-service-python/.env
+backend-laravel/.env
+node_modules/
+.venv/
